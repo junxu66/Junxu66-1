@@ -8,6 +8,9 @@ desktop.ini
 .idea/
 *.swp
 
+# AI 工作目录
+.workbuddy/
+
 # 依赖与产物
 node_modules/
 dist/
